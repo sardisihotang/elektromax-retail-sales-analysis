@@ -26,10 +26,6 @@ File Excel yang digunakan terdiri dari beberapa sheet berikut:
 - `DIM_KARYAWAN`
 - `DIM_PROMOSI`
 
-**Sumber Dataset:** [Masukkan URL sumber dataset publik beserta informasi lisensi atau ketentuan penggunaannya.]
-
-**Privasi Data:** Dataset pelanggan asli memuat informasi pribadi seperti nama, alamat email, dan nomor telepon. Informasi tersebut tidak boleh dipublikasikan secara terbuka. Gunakan dataset yang telah dianonimkan atau diagregasi, serta pastikan penggunaannya sesuai dengan ketentuan lisensi sumber data.
-
 ## Tools yang Digunakan
 - Microsoft Excel — pemeriksaan dan eksplorasi awal dataset.
 - Power Query — pembersihan dan transformasi data.
